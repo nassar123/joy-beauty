@@ -414,9 +414,28 @@ body {
 
 /* RESPONSIVIDADE */
 
+
 /* AJUSTES PARA CELULAR */
 @media (max-width: 768px) {
 
+    .inicio-apresentacao {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .foto-destaque {
+        max-width: 100%;
+    }
+
+    .servico {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .extras {
+        grid-template-columns: 1fr;
+    }
+    
     .carrossel {
         height: 210px;
         overflow: hidden;
