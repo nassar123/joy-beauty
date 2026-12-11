@@ -414,109 +414,73 @@ body {
 
 /* RESPONSIVIDADE */
 
-@media (max-width: 760px) {
+/* AJUSTES PARA CELULAR */
+@media (max-width: 768px) {
 
-    .topo {
-        padding: 13px 5%;
-        flex-wrap: wrap;
-        min-height: 75px;
+    .carrossel {
+        height: 210px;
+        overflow: hidden;
     }
 
-    .logo {
-        font-size: 43px;
+    .slide img {
+        width: 100%;
+        height: 210px;
+        object-fit: cover;
     }
 
-    .menu-btn {
-        display: block;
+    .inicio-apresentacao {
+        margin: 0;
+        padding: 25px 18px;
+        text-align: center;
+    }
+
+    .foto-destaque {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 15px;
     }
 
     .menu {
         display: none;
-        width: 100%;
         flex-direction: column;
-        gap: 4px;
-        align-items: stretch;
-        padding: 8px 0;
+        width: 100%;
     }
 
     .menu.aberto {
         display: flex;
     }
 
-    .menu a {
-        padding: 10px;
-        border-bottom: 1px solid #ffffff55;
+    .menu-btn {
+        display: block;
     }
 
-    .carrossel {
-        height: 230px;
+    h1 {
+        font-size: 26px;
     }
 
-    .seta {
-        width: 40px;
-        height: 40px;
+    h2 {
+        font-size: 22px;
     }
 
-    .anterior {
-        left: 12px;
+    p {
+        font-size: 15px;
     }
+}
 
-    .proxima {
-        right: 12px;
-    }
+/* CELULARES MENORES */
+@media (max-width: 400px) {
 
-    .apresentacao,
-    .inicio-apresentacao,
-    .sobre-resumo {
-        grid-template-columns: 1fr;
-        gap: 20px;
-        margin: 22px 14px;
-        padding: 20px;
-    }
-
-    .inicio-apresentacao {
-        margin: 0;
-        border-radius: 0 0 18px 18px;
+    .carrossel,
+    .slide img {
+        height: 185px;
     }
 
     .foto-destaque {
-        height: 270px;
-    }
-
-    .texto-apresentacao h1 {
-        font-size: 39px;
-        text-align: center;
-    }
-
-    .apresentacao p {
-        text-align: center;
-        font-size: 15px;
-    }
-
-    .servico {
-        grid-template-columns: 1fr;
-        gap: 15px;
-        padding: 10px 5px 25px;
-        border-bottom: 1px solid #f0c4d9;
-    }
-
-    .servico img {
-        height: 220px;
-    }
-
-    .descricao {
-        padding: 0 8px;
-    }
-
-    .extras {
-        grid-template-columns: 1fr;
-    }
-
-    .pagina {
-        padding: 0 15px;
-    }
-
-    .caixa-cuidados {
-        padding: 20px;
+        height: 205px;
     }
 }
